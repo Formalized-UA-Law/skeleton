@@ -2,7 +2,7 @@
 
 Другий шар над корпусом [Formalized-UA-Law/source-of-truth](https://github.com/Formalized-UA-Law/source-of-truth). Там лежать офіційні HTML і звірені з ними Markdown-тексти. Цей репозиторій HTML не копіює.
 
-Зафіксований коміт корпусу: `736055ecb1cecf8a1a739a04ae59545ebcbd44fd`. SHA-256 кожного `source.htm` збігається з `meta.json` і записаний у `data/skeleton.json`.
+Зафіксований коміт корпусу: `3a4cdbefcbc1e3e774b97609944ad969a5437f7a`. SHA-256 кожного `source.htm` збігається з `meta.json` і записаний у `data/skeleton.json`.
 
 Каркас читає `text.md` і зберігає структуру, а не переказує норми:
 
@@ -14,22 +14,25 @@
 
 Номери не перенумеровуються в суцільний ряд `1..N`. Прогалини, суфікси й порядок офіційного тексту зберігаються. Код статті `a * 10000 + b * 100 + c` однозначний, доки `b` і `c` менші за 100. Це перевіряється для кожної статті.
 
-## Десять актів
+## Одинадцять актів
 
 | Акт | Статті | Прогалини | Вирішені посилання | Немає цілі | Неоднозначні | Поза корпусом |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Конституція України](https://github.com/Formalized-UA-Law/source-of-truth/blob/736055ecb1cecf8a1a739a04ae59545ebcbd44fd/acts/254%D0%BA-96-%D0%B2%D1%80/text.md) | 166 | 3 | 192 | 0 | 0 | 1 |
-| [Цивільний кодекс України](https://github.com/Formalized-UA-Law/source-of-truth/blob/736055ecb1cecf8a1a739a04ae59545ebcbd44fd/acts/435-15/text.md) | 1329 | 18 | 853 | 13 | 0 | 5 |
-| [Цивільний процесуальний кодекс України](https://github.com/Formalized-UA-Law/source-of-truth/blob/736055ecb1cecf8a1a739a04ae59545ebcbd44fd/acts/1618-15/text.md) | 525 | 0 | 730 | 0 | 0 | 10 |
-| [Кримінальний кодекс України](https://github.com/Formalized-UA-Law/source-of-truth/blob/736055ecb1cecf8a1a739a04ae59545ebcbd44fd/acts/2341-14/text.md) | 566 | 5 | 1311 | 28 | 0 | 18 |
-| [Кримінальний процесуальний кодекс України](https://github.com/Formalized-UA-Law/source-of-truth/blob/736055ecb1cecf8a1a739a04ae59545ebcbd44fd/acts/4651-17/text.md) | 679 | 15 | 2321 | 8 | 0 | 20 |
-| [Кодекс адміністративного судочинства України](https://github.com/Formalized-UA-Law/source-of-truth/blob/736055ecb1cecf8a1a739a04ae59545ebcbd44fd/acts/2747-15/text.md) | 409 | 0 | 766 | 0 | 0 | 21 |
-| [Кодекс України про адміністративні правопорушення](https://github.com/Formalized-UA-Law/source-of-truth/blob/736055ecb1cecf8a1a739a04ae59545ebcbd44fd/acts/8073-10/text.md) | 784 | 0 | 2639 | 2 | 2 | 29 |
-| [Сімейний кодекс України](https://github.com/Formalized-UA-Law/source-of-truth/blob/736055ecb1cecf8a1a739a04ae59545ebcbd44fd/acts/2947-14/text.md) | 286 | 9 | 323 | 14 | 0 | 2 |
-| [Кодекс законів про працю України](https://github.com/Formalized-UA-Law/source-of-truth/blob/736055ecb1cecf8a1a739a04ae59545ebcbd44fd/acts/322-08/text.md) | 298 | 12 | 471 | 23 | 0 | 10 |
-| [Земельний кодекс України](https://github.com/Formalized-UA-Law/source-of-truth/blob/736055ecb1cecf8a1a739a04ae59545ebcbd44fd/acts/2768-14/text.md) | 234 | 1 | 812 | 1 | 0 | 29 |
+| [Конституція України](https://github.com/Formalized-UA-Law/source-of-truth/blob/3a4cdbefcbc1e3e774b97609944ad969a5437f7a/acts/254%D0%BA-96-%D0%B2%D1%80/text.md) | 166 | 3 | 192 | 0 | 0 | 1 |
+| [Цивільний кодекс України](https://github.com/Formalized-UA-Law/source-of-truth/blob/3a4cdbefcbc1e3e774b97609944ad969a5437f7a/acts/435-15/text.md) | 1329 | 18 | 853 | 13 | 0 | 5 |
+| [Цивільний процесуальний кодекс України](https://github.com/Formalized-UA-Law/source-of-truth/blob/3a4cdbefcbc1e3e774b97609944ad969a5437f7a/acts/1618-15/text.md) | 525 | 0 | 730 | 0 | 0 | 10 |
+| [Кримінальний кодекс України](https://github.com/Formalized-UA-Law/source-of-truth/blob/3a4cdbefcbc1e3e774b97609944ad969a5437f7a/acts/2341-14/text.md) | 566 | 5 | 1311 | 28 | 0 | 18 |
+| [Кримінальний процесуальний кодекс України](https://github.com/Formalized-UA-Law/source-of-truth/blob/3a4cdbefcbc1e3e774b97609944ad969a5437f7a/acts/4651-17/text.md) | 679 | 15 | 2322 | 8 | 0 | 19 |
+| [Кодекс адміністративного судочинства України](https://github.com/Formalized-UA-Law/source-of-truth/blob/3a4cdbefcbc1e3e774b97609944ad969a5437f7a/acts/2747-15/text.md) | 409 | 0 | 766 | 0 | 0 | 21 |
+| [Кодекс України про адміністративні правопорушення](https://github.com/Formalized-UA-Law/source-of-truth/blob/3a4cdbefcbc1e3e774b97609944ad969a5437f7a/acts/8073-10/text.md) | 784 | 0 | 2641 | 2 | 2 | 27 |
+| [Сімейний кодекс України](https://github.com/Formalized-UA-Law/source-of-truth/blob/3a4cdbefcbc1e3e774b97609944ad969a5437f7a/acts/2947-14/text.md) | 286 | 9 | 323 | 14 | 0 | 2 |
+| [Кодекс законів про працю України](https://github.com/Formalized-UA-Law/source-of-truth/blob/3a4cdbefcbc1e3e774b97609944ad969a5437f7a/acts/322-08/text.md) | 298 | 12 | 471 | 23 | 0 | 10 |
+| [Земельний кодекс України](https://github.com/Formalized-UA-Law/source-of-truth/blob/3a4cdbefcbc1e3e774b97609944ad969a5437f7a/acts/2768-14/text.md) | 234 | 1 | 812 | 1 | 0 | 29 |
+| [Податковий кодекс України](https://github.com/Formalized-UA-Law/source-of-truth/blob/3a4cdbefcbc1e3e774b97609944ad969a5437f7a/acts/2755-17/text.md) | 315 | 79 | 5865 | 28 | 0 | 148 |
 
-Разом 5276 статей і 10418 вирішених посилань. 89 посилань називають статтю, якої немає серед заголовків цієї редакції: здебільшого це примітка «Статтю N виключено», а заголовок уже знятий. 145 посилань ведуть у закон поза цими десятьма актами.
+Разом 5591 стаття і 16286 вирішених посилань. 117 посилань називають статтю, якої немає серед заголовків цієї редакції: здебільшого це примітка «Статтю N виключено», а заголовок уже знятий. 290 посилань ведуть у закон поза цими одинадцятьма актами.
+
+Податковий кодекс додано пізніше, на коміті корпусу `3a4cdbefcbc1e3e774b97609944ad969a5437f7a`. Статті десяти попередніх актів не змінилися; три посилання КПК і КУпАП на Податковий кодекс, які раніше лишалися поза корпусом, тепер вирішені. Податковий кодекс нумерує норми пунктами з крапками («14.1», «14.1.1»), тому лічильники частин і пунктів для нього мало що кажуть. Його 79 прогалин — здебільшого статті 143–161 і розділи, що втратили чинність.
 
 У КУпАП стаття 163 стоїть двічі: виключена примітка і чинна стаття «Розміщення цінних паперів». Обидва посилання на 163 позначені неоднозначними. Офіційний рядок примітки каже «статтею 18831» без дефіса, тоді як заголовок має номер 188-31. Каркас не виправляє офіційний рядок, тож це посилання лишається без цілі.
 
@@ -42,7 +45,7 @@
 Після номера:
 
 - «цього кодексу», «цієї конституції», «цього закону» лишають посилання в поточному акті;
-- назва одного з десяти актів веде в цей акт;
+- назва одного з одинадцяти актів веде в цей акт;
 - інше «закону», «кодексу» чи «конституції» лишає посилання поза корпусом;
 - якщо акта не названо, посилання лишається в поточному.
 
@@ -70,7 +73,7 @@ Python окремо тримає зв’язок із корпусом: хеш `
 
 ## Як зібрати
 
-Поруч має лежати корпус, за замовчуванням `../source-of-truth`, на коміті `736055ecb1cecf8a1a739a04ae59545ebcbd44fd`.
+Поруч має лежати корпус, за замовчуванням `../source-of-truth`, на коміті `3a4cdbefcbc1e3e774b97609944ad969a5437f7a`.
 
 ```sh
 python3 tools/build_skeleton.py
