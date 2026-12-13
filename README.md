@@ -63,7 +63,7 @@ Lean 4.36.0, без Mathlib. Для кожного акта ядро перев�
 - для КУпАП: код 1630000 зустрічається двічі, решта кодів унікальна, повний список неспадний;
 - що кожен вирішений код посилання є в списку кодів акта-цілі, включно з посиланням в інший акт цього корпусу.
 
-`sorry` і `admit` у джерелах немає. `Skeleton.lean` друкує аксіоми теорем кожного виду. Зібрані теореми залежать лише від `propext` або не залежать від аксіом зовсім.
+`sorry`, `admit` і `native_decide` у джерелах немає. `tools/verify.py` після `lake build` виконує `#print axioms` для кожної теореми, включно з посиланнями і з `increasing_nodup`. Дозволені лише `propext`, `Classical.choice` і `Quot.sound`. Зібрані теореми залежать від `propext` або не залежать від аксіом зовсім.
 
 Python окремо тримає зв’язок із корпусом: хеш `source.htm`, коміт і повторний розбір `text.md`. Lean доводить властивості вже зібраного списку.
 
@@ -77,4 +77,4 @@ lake build
 python3 tools/verify.py
 ```
 
-`tools/build_skeleton.py` переписує `data/skeleton.json` і `Skeleton/Generated.lean`. `tools/verify.py` відмовляється, якщо повторний розбір розходиться з цими файлами, якщо хеш `source.htm` не збігається з `meta.json`, або якщо в Lean-файлах є `sorry` чи `admit`.
+`tools/build_skeleton.py` переписує `data/skeleton.json` і `Skeleton/Generated.lean`. `tools/verify.py` відмовляється, якщо повторний розбір розходиться з цими файлами, якщо хеш `source.htm` не збігається з `meta.json`, якщо в Lean-файлах є `sorry`, `admit`, `native_decide` або `axiom`, або якщо теорема залежить від аксіоми поза `propext`, `Classical.choice` і `Quot.sound`.

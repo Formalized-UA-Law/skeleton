@@ -4,8 +4,9 @@ import Skeleton.Generated
 open Skeleton.Generated
 
 /-
-`lake build` elaborates every theorem in `Skeleton.Generated`.
+`lake build` elaborates every theorem.
 These commands record the axioms of one theorem of each kind.
+`tools/verify.py` prints the axioms of every theorem.
 -/
 
 #print axioms constitution_nodup
